@@ -1,26 +1,26 @@
 class SupabaseBeta < Formula
   desc "Supabase CLI"
   homepage "https://supabase.com"
-  version "3.6.0-beta.1"
+  version "3.6.0-beta.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.1/supabase_3.6.0-beta.1_darwin_arm64.tar.gz"
-      sha256 "74eee97a855958fab49327e3a22629ee66a833d80016d12a6e44c767affe1495"
+      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.2/supabase_3.6.0-beta.2_darwin_arm64.tar.gz"
+      sha256 "bba0bcace1908ba4ed0ab10b1158deb31477dff9f48fee1f59c5154d27c03eec"
     else
-      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.1/supabase_3.6.0-beta.1_darwin_amd64.tar.gz"
-      sha256 "2e663e2d994a37e33b164ad37f088fd2e6db34e16daa9dfa2ead8993e2be786a"
+      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.2/supabase_3.6.0-beta.2_darwin_amd64.tar.gz"
+      sha256 "def50083e46de0828e8dd63266ec56805b84de41f359a958353539e71658f4a0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.1/supabase_3.6.0-beta.1_linux_arm64.tar.gz"
-      sha256 "be1af8e4923d838292fce3ce892b99d9b0be78fd365d263d924f96181ecaf916"
+      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.2/supabase_3.6.0-beta.2_linux_arm64.tar.gz"
+      sha256 "7be9459ddbb19471926ca2c676b2db5a06a04be43a819ee9b8496c3ec10203a9"
     else
-      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.1/supabase_3.6.0-beta.1_linux_amd64.tar.gz"
-      sha256 "301bbc376aea2bfb390db7acd43bec833881ddd6eecb541c14b781900bfffad3"
+      url "https://github.com/supabase/cli/releases/download/v3.6.0-beta.2/supabase_3.6.0-beta.2_linux_amd64.tar.gz"
+      sha256 "be2e5e3c4e68a7adab210cdec4178c458ec1923ef50ada0a7a45e69bc6a04844"
     end
   end
 
